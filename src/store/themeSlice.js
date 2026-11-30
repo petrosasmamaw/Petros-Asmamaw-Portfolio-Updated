@@ -1,11 +1,13 @@
 import { createSlice } from '@reduxjs/toolkit';
 
-// Get initial theme from localStorage or default to dark
+// Light by default; only use dark if the visitor chose it with the toggle
 const getInitialTheme = () => {
-  if (typeof window === 'undefined') return 'dark';
-  const savedTheme = localStorage.getItem('theme');
-  if (savedTheme) return savedTheme;
-  return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  if (typeof window === 'undefined') return 'light';
+  try {
+    return localStorage.getItem('theme') === 'dark' ? 'dark' : 'light';
+  } catch {
+    return 'light';
+  }
 };
 
 const themeSlice = createSlice({

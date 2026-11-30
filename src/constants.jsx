@@ -9,9 +9,6 @@ import {
 const resume = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037778/portfolio/images/resume2.png';
 const certificate1 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037725/portfolio/images/Petros-Asmamaw-Udemy-Certificate.jpg';
 const certificate2 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037728/portfolio/images/PetrosAsmamawReact.jpg';
-const HAdmin = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037591/portfolio/images/HAdmin.png';
-const hotel = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037695/portfolio/images/hotel.png';
-const client = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037422/portfolio/images/client.png';
 
 const shopping = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037803/portfolio/images/shopping.png';
 const admin = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037353/portfolio/images/admin.png';
@@ -23,26 +20,14 @@ const notesApp = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto
 const college = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037776/portfolio/images/college.png';
 const quiz = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037763/portfolio/images/quiz.png';
 const portfolio = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037749/portfolio/images/portfolio.png';
-const hospitalAdmin = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037657/portfolio/images/hospitalAdmin.png';
-const hospitalPatient = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037696/portfolio/images/hospitalPatient.png';
-const hospitalDoctor = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037639/portfolio/images/hospitalDoctor.png';
 const qandliai1 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037756/portfolio/images/qandliai1.png';
 const qandliai2 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037751/portfolio/images/qandliai2.png';
 const qandliai3 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037753/portfolio/images/qandliai3.png';
 const qandliai4 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037772/portfolio/images/qandliai4.png';
 const qandliai5 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037767/portfolio/images/qandliai5.png';
-const ElectricErp1 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037513/portfolio/images/ElectricErp1.jpg';
-const ElectricErp2 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037518/portfolio/images/ElectricErp2.jpg';
-const ElectricErp3 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037524/portfolio/images/ElectricErp3.jpg';
-const lms1 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037650/portfolio/images/lms1.png';
-const lms2 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037657/portfolio/images/lms2.png';
-const lms3 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037666/portfolio/images/lms3.png';
 const addisElectric1 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037315/portfolio/images/addis_electric_ecommrce_site.png';
 const addisElectric2 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037345/portfolio/images/adiss_electric_2.png';
 const addisElectric3 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037347/portfolio/images/adiss_electric_3.png';
-const tamagnCheck1 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037787/portfolio/images/tamagn_check.png';
-const tamagnCheck2 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037783/portfolio/images/tamagn_check_3.png';
-const tamagnCheck3 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037783/portfolio/images/tamagn_check_3__2_.png';
 const resumePdf = 'https://res.cloudinary.com/asmiy35i/raw/upload/v1787037795/portfolio/documents/resume_petros_asmamaw_2p.pdf';
 
 
@@ -50,27 +35,54 @@ const resumePdf = 'https://res.cloudinary.com/asmiy35i/raw/upload/v1787037795/po
 export const EXPERTISE_CARDS = [
   {
     title: "Frontend Development",
-    icon: <Layout className="w-8 h-8 text-indigo-600 dark:text-indigo-400" />,
+    icon: <Layout className="w-5 h-5" />,
     tech: "HTML, CSS, JavaScript, React,next.js, Tailwind CSS",
     description: "Craft pixel-perfect, responsive interfaces with accessible React and Tailwind workflows."
   },
   {
     title: "Backend Development",
-    icon: <Cpu className="w-8 h-8 text-blue-600 dark:text-blue-400" />,
+    icon: <Cpu className="w-5 h-5" />,
     tech: "Node.js, Express.js REST APIs, Authentication",
     description: "Build secure, scalable APIs and services using Node.js, Express, and best practices."
   },
   {
     title: "Database Management",
-    icon: <HardDrive className="w-8 h-8 text-emerald-600 dark:text-emerald-400" />,
+    icon: <HardDrive className="w-5 h-5" />,
     tech: "MongoDB / SQL databases, Supabase, Airtable",
     description: "Design resilient, high-performance data models and queries for scalable applications."
   },
   {
     title: "Deployment & Hosting",
-    icon: <Globe className="w-8 h-8 text-violet-600 dark:text-purple-400" />,
+    icon: <Globe className="w-5 h-5" />,
     tech: "Vercel, Netlify, Render, Cloud services",
     description: "Optimize CI/CD, deployments, and performance for fast, reliable production experiences."
+  }
+];
+
+export const MOBILE_APP_CARDS = [
+  {
+    title: "React Native & Expo",
+    icon: <Smartphone className="w-5 h-5" />,
+    tech: "React Native, Expo, Redux Toolkit, EAS Build",
+    description: "Build cross-platform Android and iOS apps that share logic and APIs with your web product."
+  },
+  {
+    title: "Flutter Apps",
+    icon: <Layers className="w-5 h-5" />,
+    tech: "Flutter, Dart, Material 3, REST APIs",
+    description: "Build smooth, natively compiled Flutter interfaces from a single codebase for every screen size."
+  },
+  {
+    title: "Offline-first & PWA",
+    icon: <Zap className="w-5 h-5" />,
+    tech: "Service workers, sync queues, installable PWAs",
+    description: "Keep apps working without internet and sync safely when the connection comes back."
+  },
+  {
+    title: "Maps, GPS & Alerts",
+    icon: <Globe className="w-5 h-5" />,
+    tech: "Geolocation, live tracking, push notifications, SMS OTP",
+    description: "Add real-time location, trip tracking, push alerts and secure phone OTP to mobile workflows."
   }
 ];
 
@@ -80,28 +92,28 @@ export const AI_POWERED_APPLICATIONS = [
     tech: 'LLM Integration',
     description:
       'Built smart writing workflows with prompt engineering, response refinement, and reusable templates for faster content production.',
-    icon: <Sparkles className="w-6 h-6 text-indigo-600 dark:text-indigo-400" />,
+    icon: <Sparkles className="w-5 h-5" />,
   },
   {
     title: 'Conversational Chat App',
     tech: 'Chatbot UX',
     description:
       'Designed context-aware chat interfaces with session memory, clear fallback flows, and user-friendly prompt handling.',
-    icon: <Bot className="w-6 h-6 text-blue-600 dark:text-blue-400" />,
+    icon: <Bot className="w-5 h-5" />,
   },
   {
     title: 'AI Search & Insights',
     tech: 'Semantic Search',
     description:
       'Implemented intelligent retrieval patterns to surface relevant information quickly using embeddings and ranking strategies.',
-    icon: <Brain className="w-6 h-6 text-emerald-600 dark:text-emerald-400" />,
+    icon: <Brain className="w-5 h-5" />,
   },
   {
     title: 'Automation Pipelines',
     tech: 'Agent Workflows',
     description:
       'Created AI-powered automation chains to connect tools, summarize outputs, and streamline repetitive product operations.',
-    icon: <Workflow className="w-6 h-6 text-fuchsia-600 dark:text-fuchsia-400" />,
+    icon: <Workflow className="w-5 h-5" />,
   },
 ];
 
@@ -114,51 +126,74 @@ export const SKILL_GROUPS = [
       { name: "JavaScript", icon: "javascript", desc: "Dynamic logic" },
       { name: "TypeScript", icon: "typescript", desc: "Typed JavaScript" },
       { name: "HTML5", icon: "html5", desc: "Semantic structure" },
-      { name: "CSS3", icon: "css3", desc: "Styling & layout", iconComponent: <Code className="w-6 h-6 text-indigo-600 dark:text-indigo-400" /> },
+      { name: "CSS3", icon: "css3", desc: "Styling & layout", iconComponent: <Code className="w-5 h-5" /> },
       { name: "Tailwind CSS", icon: "tailwindcss", desc: "Utility-first CSS framework" },
       { name: "shadcn/ui", icon: "shadcnui", desc: "Accessible UI components" },
       { name: "Material UI (MUI)", icon: "mui", desc: "React component library" },
       { name: "Framer Motion", icon: "framer", desc: "UI animation library" },
       { name: "Redux", icon: "redux", desc: "State management" },
       { name: "Mobile-first design", icon: "responsive", desc: "Responsive layouts" },
-      { name: "Figma", icon: "figma", desc: "Design handoff" }
+      { name: "Figma", icon: "figma", desc: "Design handoff" },
+      { name: "Vite", icon: "vite", desc: "Fast frontend tooling" },
+      { name: "Chart.js", icon: "chartdotjs", desc: "Dashboards & analytics charts" },
+      { name: "Leaflet Maps", icon: "leaflet", desc: "Interactive maps & routing" },
+      { name: "i18n (EN / Amharic)", icon: "googletranslate", desc: "Multilingual interfaces" }
+    ]
+  },
+  {
+    title: "Mobile Development",
+    skills: [
+      { name: "React Native", icon: "react", desc: "Cross-platform mobile apps" },
+      { name: "Expo", icon: "expo", desc: "React Native tooling & EAS builds" },
+      { name: "Flutter", icon: "flutter", desc: "Cross-platform UI toolkit" },
+      { name: "Dart", icon: "dart", desc: "Flutter programming language" },
+      { name: "Android & iOS builds", icon: "android", desc: "APK / store-ready releases" },
+      { name: "PWA & Offline-first", icon: "pwa", desc: "Installable apps with offline sync" },
+      { name: "Push Notifications", icon: "expo", desc: "Real-time mobile alerts", iconComponent: <Smartphone className="w-5 h-5" /> },
+      { name: "GPS & Geolocation", icon: "googlemaps", desc: "Live location & navigation" }
     ]
   },
   {
     title: "Backend",
     skills: [
-      { name: "Node.js", icon: "nodedotjs", desc: "Server-side JS", iconComponent: <Cpu className="w-6 h-6 text-green-600 dark:text-green-400" /> },
+      { name: "Node.js", icon: "nodedotjs", desc: "Server-side JS", iconComponent: <Cpu className="w-5 h-5" /> },
       { name: "Express.js", icon: "express", desc: "Web application framework" },
       { name: "PHP", icon: "php", desc: "Server-side scripting" },
       { name: "Laravel", icon: "laravel", desc: "PHP web framework" },
       { name: "REST APIs", icon: "postman", desc: "RESTful architecture" },
-      { name: "API Development", icon: "fastapi", desc: "Backend services" }
+      { name: "API Development", icon: "fastapi", desc: "Backend services" },
+      { name: "Socket.io", icon: "socketdotio", desc: "Real-time WebSockets" },
+      { name: "Zod", icon: "zod", desc: "Schema validation" },
+      { name: "Role-based access (RBAC)", icon: "auth0", desc: "Multi-role permissions", iconComponent: <Shield className="w-5 h-5" /> },
+      { name: "Offline sync & queues", icon: "databricks", desc: "Reliable data sync", iconComponent: <Workflow className="w-5 h-5" /> }
     ]
   },
   {
     title: "Database",
     skills: [
-      { name: "MongoDB", icon: "mongodb", desc: "NoSQL document database", iconComponent: <HardDrive className="w-6 h-6 text-green-600 dark:text-green-500" /> },
+      { name: "MongoDB", icon: "mongodb", desc: "NoSQL document database", iconComponent: <HardDrive className="w-5 h-5" /> },
       { name: "PostgreSQL", icon: "postgresql", desc: "Relational database" },
       { name: "Neon", icon: "neon", desc: "Serverless Postgres" },
       { name: "Prisma ORM", icon: "prisma", desc: "Type-safe database ORM" },
       { name: "Supabase", icon: "supabase", desc: "Backend-as-a-service" },
-      { name: "Airtable", icon: "airtable", desc: "Low-code database platform" }
+      { name: "Airtable", icon: "airtable", desc: "Low-code database platform" },
+      { name: "Double-entry Ledger", icon: "postgresql", desc: "Financial-grade accounting data", iconComponent: <Database className="w-5 h-5" /> }
     ]
   },
   {
     title: "Authentication & Security",
     skills: [
-      { name: "Authentication & Authorization", icon: "auth0", desc: "User access control", iconComponent: <Shield className="w-6 h-6 text-blue-600 dark:text-blue-400" /> },
+      { name: "Authentication & Authorization", icon: "auth0", desc: "User access control", iconComponent: <Shield className="w-5 h-5" /> },
       { name: "JSON Web Tokens (JWT)", icon: "jwt", desc: "Secure token-based auth" },
       { name: "Supabase Auth", icon: "supabase", desc: "Modern auth solution" },
-      { name: "Better Auth", icon: "auth0", desc: "Flexible auth framework" }
+      { name: "Better Auth", icon: "auth0", desc: "Flexible auth framework" },
+      { name: "SMS OTP Verification", icon: "twilio", desc: "Phone-based 2-step security", iconComponent: <Smartphone className="w-5 h-5" /> }
     ]
   },
   {
     title: "AI / Modern Tech",
     skills: [
-      { name: "AI Application Development", icon: "openai", desc: "AI integration", iconComponent: <Zap className="w-6 h-6 text-amber-500 dark:text-yellow-400" /> },
+      { name: "AI Application Development", icon: "openai", desc: "AI integration", iconComponent: <Zap className="w-5 h-5" /> },
       { name: "Generative AI Integration", icon: "openai", desc: "AI-powered features" },
       { name: "LLM APIs (Gemini API)", icon: "google", desc: "Large language models" },
       { name: "Prompt Engineering", icon: "openai", desc: "AI optimization" }
@@ -174,15 +209,17 @@ export const SKILL_GROUPS = [
       { name: "Cloudinary", icon: "cloudinary", desc: "Media storage & CDN" },
       { name: "Google Cloud Platform", icon: "googlecloud", desc: "Cloud infrastructure" },
       { name: "Debugging", icon: "devto", desc: "Error resolution" },
-      { name: "Chrome DevTools", icon: "googlechrome", desc: "Browser debugging", iconComponent: <Monitor className="w-6 h-6 text-slate-600 dark:text-slate-300" /> }
+      { name: "Chrome DevTools", icon: "googlechrome", desc: "Browser debugging", iconComponent: <Monitor className="w-5 h-5" /> }
     ]
   },
   {
     title: "Payments",
     skills: [
       { name: "Stripe", icon: "stripe", desc: "Online payments" },
-      { name: "Telebirr", icon: "telebirr", desc: "Ethiopian mobile money", iconComponent: <Smartphone className="w-6 h-6 text-emerald-600 dark:text-emerald-400" /> },
-      { name: "Commercial Bank of Ethiopia", icon: "cbe", desc: "Bank payment integration", iconComponent: <CreditCard className="w-6 h-6 text-sky-600 dark:text-sky-400" /> }
+      { name: "Telebirr", icon: "telebirr", desc: "Ethiopian mobile money", iconComponent: <Smartphone className="w-5 h-5" /> },
+      { name: "Commercial Bank of Ethiopia", icon: "cbe", desc: "Bank payment integration", iconComponent: <CreditCard className="w-5 h-5" /> },
+      { name: "Chapa", icon: "chapa", desc: "Ethiopian payment gateway", iconComponent: <CreditCard className="w-5 h-5" /> },
+      { name: "CBE Birr & Amole", icon: "cbebirr", desc: "Mobile wallet payments", iconComponent: <Smartphone className="w-5 h-5" /> }
     ]
   }
 ];
@@ -211,6 +248,100 @@ export const CERTIFICATES = [
 
 export const FULLSTACK_PROJECTS = [
   {
+    id: 10,
+    type: 'Web + Mobile',
+    category: 'Logistics · Fleet',
+    image: { src: '/projects/tml-1.webp', alt: 'TMLogistx movement officer live dispatch map' },
+    imageGallery: [
+      { src: '/projects/tml-1.webp', alt: 'Movement Officer: live dispatch map with ETA-ranked vehicles' },
+      { src: '/projects/tml-2.webp', alt: 'System Admin, Master Person and Logistics Coordinator: fleet, fuel and accident control' },
+      { src: '/projects/tml-3.webp', alt: 'Staff and Driver React Native app: Car is coming card and 5-step trip flow' },
+    ],
+    title: 'TMLogistx - Staff Movement & Fleet Platform',
+    description:
+      'Fleet and staff-transport platform for multi-country organisations. It has a live dispatch map with ETA-ranked cars, real-time GPS, fuel and accident tracking, Uber/RIDE fallback, and a bilingual React Native app.',
+    roles: [
+      { name: 'System Admin', desc: 'Countries, projects & audit' },
+      { name: 'Master Person', desc: 'Budgets & executive reports' },
+      { name: 'Logistics Coordinator', desc: 'Vehicles, fuel & repairs' },
+      { name: 'Movement Officer', desc: 'Live dispatch & taxis' },
+      { name: 'Driver', desc: 'Trips, GPS & incident reports' },
+      { name: 'Staff', desc: 'Request & track rides' },
+    ],
+    tags: ['React Native', 'Expo', 'React', 'Node.js', 'Express', 'PostgreSQL', 'Neon', 'Socket.io', 'Redux Toolkit', 'Geoapify Maps', 'Leaflet', 'Chart.js', 'JWT RBAC', 'i18n (EN/AM)'],
+    repoLinks: [
+      { label: 'GitHub Repo', url: 'https://github.com/petrosasmamaw/TMLogistx' },
+    ],
+  },
+  {
+    id: 11,
+    type: 'Web + Mobile',
+    category: 'FinTech · SACCO Banking',
+    image: { src: '/projects/sacco-1.webp', alt: 'Tila SACCO super admin head office dashboard' },
+    imageGallery: [
+      { src: '/projects/sacco-1.webp', alt: 'Super Admin: branches, Axion products, payroll and bulk SMS' },
+      { src: '/projects/sacco-2.webp', alt: 'Branch Admin and Teller: withdrawal terminal with SMS OTP and double-entry ledger' },
+      { src: '/projects/sacco-3.webp', alt: 'Member mobile banking app: balance, digital receipts and Axion holdings' },
+    ],
+    title: 'Tila SACCO - Banking Platform & Member App',
+    description:
+      'Savings and credit co-op system with a double-entry ledger, SMS-OTP withdrawals, Axion investment units, multi-branch tellers, payroll and attendance on the Ethiopian calendar, plus a React Native member app.',
+    roles: [
+      { name: 'Super Admin', desc: 'Branches, products & payroll' },
+      { name: 'Branch Admin', desc: 'Members, Axion sales & attendance' },
+      { name: 'Teller', desc: 'Deposits & OTP withdrawals' },
+      { name: 'Member', desc: 'Mobile balance & receipts' },
+    ],
+    tags: ['React Native', 'Expo', 'React', 'TypeScript', 'Node.js', 'Express', 'PostgreSQL', 'Neon', 'Redux Toolkit', 'SMS OTP', 'Cloudinary', 'Double-entry Ledger', 'Tailwind'],
+  },
+  {
+    id: 12,
+    type: 'Web + Mobile PWA',
+    category: 'ERP · Business',
+    image: { src: '/projects/erp-1.webp', alt: 'Beyond ERP owner command center dashboard' },
+    imageGallery: [
+      { src: '/projects/erp-1.webp', alt: 'Owner and Admin: revenue, profit, VAT and role-based access' },
+      { src: '/projects/erp-2.webp', alt: 'Manager: VAT invoices, P&L, approvals and payroll runs' },
+      { src: '/projects/erp-3.webp', alt: 'Staff: offline mobile PWA point of sale and sync queue' },
+    ],
+    title: 'Beyond ERP - Mobile-First ERP for Ethiopia',
+    description:
+      'Offline-first ERP for 12 business sectors, from retail and farms to clinics and hotels. Covers finance, payroll, invoices with 15% VAT, the Ethiopian calendar, Telebirr/CBE Birr payments, and four languages.',
+    roles: [
+      { name: 'Owner / Admin', desc: 'Full control, users & audit' },
+      { name: 'Manager', desc: 'Finance, payroll & approvals' },
+      { name: 'Staff', desc: 'Offline sales & records' },
+      { name: 'Viewer', desc: 'Read-only reports' },
+    ],
+    tags: ['Next.js 15', 'React 19', 'TypeScript', 'Node.js', 'Express', 'Prisma', 'PostgreSQL', 'PWA / Offline Sync', 'Telebirr', 'JWT RBAC', 'Zod', 'Vitest', 'Telegram Mini App'],
+    repoLinks: [
+      { label: 'GitHub Repo', url: 'https://github.com/petrosasmamaw/beyond-erp' },
+    ],
+  },
+  {
+    id: 13,
+    type: 'Web',
+    category: 'E-commerce · Grocery',
+    image: { src: '/projects/yenat-1.webp', alt: "Y'enat Market homepage" },
+    imageGallery: [
+      { src: '/projects/yenat-1.webp', alt: 'Shoppers and families: bilingual homepage with hours, directions and payments' },
+      { src: '/projects/yenat-2.webp', alt: 'Event customers: Siga butchery and searchable aisle catalog' },
+      { src: '/projects/yenat-3.webp', alt: 'Restaurants and vendors: delivery van, wholesale supply and mobile view' },
+    ],
+    title: "Y'enat Market - Ethiopian Grocery, Las Vegas",
+    description:
+      'Bilingual English/Amharic storefront for an Ethiopian grocery and butchery in Las Vegas, with a searchable aisle catalog, product modals, a ceremony meat service, a delivery van and wholesale program, and a mobile quick bar.',
+    roles: [
+      { name: 'Shoppers', desc: 'Browse aisles, hours & directions' },
+      { name: 'Event customers', desc: 'Whole sheep, goat & roasting' },
+      { name: 'Restaurants & vendors', desc: 'Wholesale & delivery' },
+    ],
+    tags: ['React 19', 'Vite', 'Tailwind CSS', 'Motion', 'Express', 'Cloudinary', 'Gemini API', 'Responsive / Mobile-first', 'SEO'],
+    repoLinks: [
+      { label: 'GitHub Repo', url: 'https://github.com/petrosasmamaw/Yenat-market' },
+    ],
+  },
+  {
     id: 0,
     type: 'Web',
     category: 'E-commerce',
@@ -227,20 +358,28 @@ export const FULLSTACK_PROJECTS = [
     liveLinks: [
       { label: 'View Live', url: 'https://addiselectricshop.online/' },
     ],
+    repoLinks: [
+      { label: 'GitHub Repo', url: 'https://github.com/petrosasmamaw/Adiss-Electric-Online-Shop' },
+    ],
   },
   {
     id: 1,
     type: 'Web',
     category: 'FinTech / AI',
-    image: { src: tamagnCheck1, alt: 'Tamagn Check receipt verification dashboard' },
+    image: { src: '/projects/tamagn-1.webp', alt: 'Tamagn Check merchant receipt verification screen' },
     imageGallery: [
-      { src: tamagnCheck1, alt: 'Tamagn Check receipt verification home' },
-      { src: tamagnCheck2, alt: 'Tamagn Check verification workflow' },
-      { src: tamagnCheck3, alt: 'Tamagn Check API and records management' },
+      { src: '/projects/tamagn-1.webp', alt: 'Merchant verifies a Telebirr receipt and gets a Genuine result' },
+      { src: '/projects/tamagn-2.webp', alt: 'Business dashboard with verification history and QR proof seal' },
+      { src: '/projects/tamagn-3.webp', alt: 'Developer Verify API with keys, cURL request and JSON response' },
     ],
     title: 'Tamagn Check',
     description:
-      'Receipt verification platform for Telebirr, CBE, Dashen, and BOA payments using screenshots, QR codes, SMS, plus a free tier and paid Verify API.',
+      'Stops fake payment receipts. It checks Telebirr, CBE, Dashen and BOA payments in under 5 seconds from a screenshot (OCR and tamper analysis), a transaction ID or a bank SMS, and issues a QR-sealed certificate for every genuine payment. A paid Verify API is included.',
+    roles: [
+      { name: 'Merchants', desc: 'Verify customer receipts before releasing goods' },
+      { name: 'Business owners', desc: 'History, fraud alerts, credits & QR certificates' },
+      { name: 'Developers', desc: 'REST Verify API, keys, webhooks & usage' },
+    ],
     tags: ['React', 'Node.js', 'Express', 'PostgreSQL', 'Cloudinary', 'Gemini', 'OCR', 'QR Code', 'Better Auth', 'Tailwind'],
     liveLinks: [
       { label: 'View Live', url: 'http://tamagncheck.online/' },
@@ -269,95 +408,6 @@ export const FULLSTACK_PROJECTS = [
       { label: 'GitHub Repo', url: 'https://github.com/petrosasmamaw/Qandil_Ai.git' },
     ],
   },
-  {
-    id: 3,
-    type: 'Web',
-    category: 'ERP / Business',
-    image: { src: ElectricErp1, alt: 'Electric ERP Dashboard' },
-    imageGallery: [
-      { src: ElectricErp1, alt: 'Electric ERP Sales and Stock Tracking' },
-      { src: ElectricErp2, alt: 'Electric ERP Inventory Management' },
-      { src: ElectricErp3, alt: 'Electric ERP Credit and Reporting' },
-    ],
-    title: 'Electric ERP - Local Supply Business System',
-    description:
-      'Lightweight PERN ERP for electrical suppliers with sales tracking, batch inventory, credit control, and daily reporting built for real local business workflows.',
-    tags: ['PERN Stack', 'PostgreSQL', 'Express.js', 'React', 'Node.js', 'Inventory Management', 'Sales Tracking', 'Real-time Updates', 'Business Operations', 'Batch Management'],
-    repoLinks: [
-      { label: 'GitHub Repo', url: '#' },
-    ],
-  },
-  {
-    id: 4,
-    type: 'Web',
-    category: 'EdTech',
-    image: { src: lms1, alt: 'LMS Learning Management System' },
-    imageGallery: [
-      { src: lms1, alt: 'LMS Admin Dashboard' },
-      { src: lms2, alt: 'LMS Student Learning Portal' },
-      { src: lms3, alt: 'LMS Courses and Exams' },
-    ],
-    title: 'LMS - Learning Platform for Ethiopian Schools',
-    description:
-      'School learning platform with courses, exams, video lessons, Chapa payments, AI content tools, QR attendance, and Cloudinary media for real classroom workflows.',
-    tags: ['React', 'Express', 'Node.js', 'PostgreSQL', 'Neon', 'Chapa Payments', 'AI Generative', 'ML', 'Cloudinary', 'QR Parser', 'Redux Toolkit', 'Tailwind'],
-    liveLinks: [
-      { label: 'Live Demo', url: 'https://lms-three-lake-48.vercel.app' },
-    ],
-    repoLinks: [
-      { label: 'GitHub Repo', url: '#' },
-    ],
-  },
-  {
-    id: 5,
-    type: 'Web',
-    category: 'Healthcare',
-    image: { src: hospitalAdmin, alt: 'hospital ecosystem dashboard suite' },
-    imageGallery: [
-      { src: hospitalPatient, alt: 'hospital patient dashboard' },
-      { src: hospitalDoctor, alt: 'hospital doctor dashboard' },
-      { src: hospitalAdmin, alt: 'hospital admin dashboard' },
-    ],
-    title: 'Hospital Management Ecosystem',
-    description:
-      'Three-portal MERN healthcare suite for patients, doctors, and admins with shared auth, appointments, clinical updates, inventory control, and synchronized APIs.',
-    tags: ['node.js','express.js','mongodb','MERN', 'React', 'Redux Toolkit', 'React Router', 'Supabase Auth', 'Airtable', 'Axios', 'Tailwind/CSS'],
-    liveLinks: [
-      { label: 'Patient', url: 'https://hospital-system-patients.vercel.app/' },
-      { label: 'Doctor', url: 'https://hospital-system-doctors.vercel.app/' },
-      { label: 'Admin', url: 'https://hospital-system-admin.vercel.app/' },
-    ],
-    repoLinks: [
-      { label: 'Patient Repo', url: 'https://github.com/petrosasmamaw/Hospital-System-Patients.git' },
-      { label: 'Doctor Repo', url: 'https://github.com/petrosasmamaw/Hospital-System-Doctors.git' },
-      { label: 'Admin Repo', url: 'https://github.com/petrosasmamaw/Hospital-System-Admin.git' },
-    ],
-  },
-  {
-    id: 6,
-    type: 'Web',
-    category: 'Booking Platform',
-    image: { src: HAdmin, alt: 'bahiroom suite dashboard' },
-    imageGallery: [
-      { src: client, alt: 'bahiroom client dashboard' },
-      { src: hotel, alt: 'bahiroom hotel dashboard' },
-      { src: HAdmin, alt: 'bahiroom admin dashboard' },
-    ],
-    title: 'BahiRoom Booking Ecosystem',
-    description:
-      'Multi-portal room booking platform for clients, hotels, and admins with listings, reservations, moderation tools, shared auth, and scalable Redux state flows.',
-    tags: ['node.js','express.js','mongodb','MERN', 'React', 'Redux Toolkit', 'React Router', 'Supabase Auth', 'Airtable', 'Axios', 'Tailwind/CSS'],
-    liveLinks: [
-      { label: 'Client', url: 'https://bahi-room-client-frontend.vercel.app/' },
-      { label: 'Hotel', url: 'https://bahi-room-hotel-frontend.vercel.app/' },
-      { label: 'Admin', url: 'https://bahi-room-admin-frontend.vercel.app/' },
-    ],
-    repoLinks: [
-      { label: 'Client Repo', url: 'https://github.com/petrosasmamaw/BahiRoom-Client-Frontend.git' },
-      { label: 'Hotel Repo', url: 'https://github.com/petrosasmamaw/BahiRoom-Hotel-Frontend.git' },
-      { label: 'Admin Repo', url: 'https://github.com/petrosasmamaw/BahiRoom-Admin-Frontend.git' },
-    ],
-  }
 ];
 
 export const REACT_PROJECTS = [

@@ -1,114 +1,160 @@
 import React, { useState } from 'react';
-import { Mail, Phone, MapPin, Send } from 'lucide-react';
+import { Phone, MapPin, Send, Copy, Check, CircleCheck, CircleAlert } from 'lucide-react';
+import { SectionHeader, Reveal } from './ui.jsx';
+import { SOCIALS } from './siteLinks.jsx';
+
+const EMAIL = 'asmamawpetros@gmail.com';
+const PHONE = '+251 89886956';
 
 export default function ContactUs() {
-  const [result, setResult] = useState('');
-  const [sending, setSending] = useState(false);
+  const [status, setStatus] = useState({ type: 'idle', message: '' });
+  const [copied, setCopied] = useState(false);
+  const sending = status.type === 'sending';
 
   const handleSubmit = async (e) => {
     e.preventDefault();
-    setSending(true);
-    setResult('Sending...');
+    setStatus({ type: 'sending', message: '' });
 
-    const formData = new FormData(e.target);
+    const form = e.currentTarget;
+    const formData = new FormData(form);
     formData.append('access_key', import.meta.env.VITE_WEB3FORMS_KEY);
 
     try {
-      const response = await fetch('https://api.web3forms.com/submit', {
-        method: 'POST',
-        body: formData,
-      });
-
+      const response = await fetch('https://api.web3forms.com/submit', { method: 'POST', body: formData });
       const data = await response.json();
-
       if (data.success) {
-        setResult('Message sent successfully!');
-        e.target.reset();
+        setStatus({ type: 'success', message: "Thanks — your message is on its way. I'll reply soon." });
+        form.reset();
       } else {
-        setResult('Error: ' + data.message);
         console.error('Web3Forms Error:', data);
+        setStatus({ type: 'error', message: data.message || 'Something went wrong. Please try again.' });
       }
     } catch (err) {
       console.error(err);
-      setResult('Something went wrong. Please try again later.');
-    } finally {
-      setSending(false);
+      setStatus({ type: 'error', message: 'Something went wrong. Please try again later.' });
     }
   };
 
-  const inputClass =
-    'w-full surface px-4 py-3.5 rounded-xl text-[var(--color-text)] placeholder:text-[var(--color-text-subtle)] focus:outline-none focus:border-[var(--color-accent)] focus:ring-2 focus:ring-[var(--color-accent)]/20 transition-colors duration-150';
+  const copyEmail = async () => {
+    try {
+      await navigator.clipboard.writeText(EMAIL);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 1800);
+    } catch {
+      window.location.href = `mailto:${EMAIL}`;
+    }
+  };
+
+  const details = [
+    { icon: <Phone size={18} />, label: 'Phone', value: PHONE, href: `tel:${PHONE.replace(/\s/g, '')}` },
+    { icon: <MapPin size={18} />, label: 'Location', value: 'Bahir Dar, Ethiopia · Remote worldwide' },
+  ];
 
   return (
-    <section id="contact" className="page-section">
-      <div className="page-container">
-        <h2 className="section-title">Contact Us</h2>
+    <section id="contact" className="section" aria-labelledby="contact-title">
+      <div className="container-x">
+        <SectionHeader
+          id="contact-title"
+          index="06"
+          eyebrow="Contact"
+          title={
+            <>
+              Let&apos;s build <em>something</em> good.
+            </>
+          }
+          description="I'm currently available for freelance work and full-time roles. Tell me about your project — I usually reply within a day."
+        />
 
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-12">
-          <div className="space-y-8">
-            <div>
-              <h3 className="section-subtitle mb-3 leading-tight">
-                Got a project? <br /> Let&apos;s talk about it.
-              </h3>
-              <p className="prose-muted text-base sm:text-lg">
-                I&apos;m currently available for freelance work and full-time roles.
-              </p>
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:gap-12">
+          <Reveal className="lg:col-span-5">
+            <div className="card p-5 sm:p-6">
+              <p className="font-mono text-xs uppercase tracking-wider text-muted">Email</p>
+              <div className="mt-2 flex items-center justify-between gap-3">
+                <a href={`mailto:${EMAIL}`} className="min-w-0 break-all font-serif text-2xl leading-tight text-ink hover:text-accent sm:text-[1.75rem]">
+                  {EMAIL}
+                </a>
+                <button type="button" onClick={copyEmail} className="icon-btn" aria-label={copied ? 'Email copied' : 'Copy email address'}>
+                  {copied ? <Check size={16} className="text-accent" /> : <Copy size={16} />}
+                </button>
+              </div>
             </div>
 
-            <div className="space-y-4">
-              {[
-                { icon: <Mail className="text-[var(--color-accent)]" size={22} />, title: 'Email', value: 'asmamawpetros@gmail.com' },
-                { icon: <Phone className="text-sky-500" size={22} />, title: 'Phone', value: '+251 89886956' },
-                { icon: <MapPin className="text-emerald-500" size={22} />, title: 'Address', value: 'Bahir Dar, Ethiopia' },
-              ].map((item) => (
-                <div key={item.title} className="flex items-center gap-4">
-                  <div className="w-12 h-12 sm:w-14 sm:h-14 shrink-0 rounded-xl flex items-center justify-center surface">
-                    {item.icon}
-                  </div>
-                  <div className="min-w-0">
-                    <h4 className="text-xs font-bold text-[var(--color-text-subtle)] uppercase tracking-wider mb-1">{item.title}</h4>
-                    <p className="text-base sm:text-lg font-bold text-[var(--color-text)] break-words">{item.value}</p>
-                  </div>
-                </div>
+            <ul className="mt-2 divide-y divide-line">
+              {details.map((d) => (
+                <li key={d.label} className="flex items-center gap-4 py-4">
+                  <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-sage-soft text-sage-ink">
+                    {d.icon}
+                  </span>
+                  <span className="min-w-0">
+                    <span className="block font-mono text-xs uppercase tracking-wider text-muted">{d.label}</span>
+                    {d.href ? (
+                      <a href={d.href} className="font-medium text-ink hover:text-accent">
+                        {d.value}
+                      </a>
+                    ) : (
+                      <span className="font-medium text-ink">{d.value}</span>
+                    )}
+                  </span>
+                </li>
+              ))}
+            </ul>
+
+            <div className="mt-4 flex flex-wrap gap-2">
+              {SOCIALS.map((s) => (
+                <a key={s.label} href={s.href} target="_blank" rel="noreferrer" aria-label={s.label} className="icon-btn">
+                  {s.icon}
+                </a>
               ))}
             </div>
-          </div>
+          </Reveal>
 
-          <div className="glass p-4 sm:p-6 md:p-8 rounded-2xl sm:rounded-3xl border border-[var(--color-border)]">
-            {result && (
-              <div className="mb-4 text-center text-[var(--color-text)] font-semibold text-sm" role="status">
-                {result}
+          <Reveal className="lg:col-span-7" delay={0.06}>
+            <form onSubmit={handleSubmit} className="card space-y-5 p-5 sm:p-8">
+              <div className="grid grid-cols-1 gap-5 sm:grid-cols-2">
+                <label className="block">
+                  <span className="mb-1.5 block text-sm font-medium text-ink">Full name</span>
+                  <input required name="name" type="text" autoComplete="name" placeholder="Jane Doe" className="field" />
+                </label>
+                <label className="block">
+                  <span className="mb-1.5 block text-sm font-medium text-ink">Email</span>
+                  <input required name="email" type="email" autoComplete="email" placeholder="jane@company.com" className="field" />
+                </label>
               </div>
-            )}
-            <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
-              <div className="space-y-1.5">
-                <label htmlFor="contact-name" className="text-sm font-bold text-[var(--color-text-muted)] ml-1">Full Name</label>
-                <input id="contact-name" required name="name" type="text" placeholder="John Doe" className={inputClass} />
-              </div>
-              <div className="space-y-1.5">
-                <label htmlFor="contact-email" className="text-sm font-bold text-[var(--color-text-muted)] ml-1">Email Address</label>
-                <input id="contact-email" required name="email" type="email" placeholder="john@example.com" className={inputClass} />
-              </div>
-              <div className="space-y-1.5">
-                <label htmlFor="contact-phone" className="text-sm font-bold text-[var(--color-text-muted)] ml-1">Phone Number</label>
-                <input id="contact-phone" name="phone" type="tel" placeholder="+251 900 000 000" className={inputClass} />
-              </div>
-              <div className="space-y-1.5">
-                <label htmlFor="contact-message" className="text-sm font-bold text-[var(--color-text-muted)] ml-1">Message</label>
+              <label className="block">
+                <span className="mb-1.5 block text-sm font-medium text-ink">
+                  Phone <span className="font-normal text-muted">(optional)</span>
+                </span>
+                <input name="phone" type="tel" autoComplete="tel" placeholder="+251 900 000 000" className="field" />
+              </label>
+              <label className="block">
+                <span className="mb-1.5 block text-sm font-medium text-ink">Project details</span>
                 <textarea
-                  id="contact-message"
                   required
                   name="message"
                   rows={5}
-                  placeholder="What's on your mind?"
-                  className={`${inputClass} resize-none`}
+                  placeholder="What are you building, and when do you need it?"
+                  className="field resize-y"
                 />
+              </label>
+
+              <div className="flex flex-col-reverse gap-4 sm:flex-row sm:items-center sm:justify-between">
+                <p
+                  role="status"
+                  aria-live="polite"
+                  className={`flex items-center gap-2 text-sm ${
+                    status.type === 'success' ? 'text-[var(--success)]' : status.type === 'error' ? 'text-[var(--error)]' : 'text-muted'
+                  }`}
+                >
+                  {status.type === 'success' && <CircleCheck size={16} className="shrink-0" />}
+                  {status.type === 'error' && <CircleAlert size={16} className="shrink-0" />}
+                  {status.message}
+                </p>
+                <button type="submit" disabled={sending} className="btn btn-accent w-full sm:w-auto">
+                  {sending ? 'Sending…' : 'Send message'} <Send size={16} />
+                </button>
               </div>
-              <button type="submit" disabled={sending} className="btn-primary w-full text-base disabled:opacity-70 disabled:cursor-not-allowed">
-                {sending ? 'Sending...' : 'Send Message'} <Send size={18} />
-              </button>
             </form>
-          </div>
+          </Reveal>
         </div>
       </div>
     </section>
