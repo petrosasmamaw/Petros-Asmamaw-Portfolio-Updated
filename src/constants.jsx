@@ -6,29 +6,29 @@ import {
   Shield, Zap, Chrome, Bot, Brain, Sparkles, Workflow, CreditCard, Smartphone
 } from 'lucide-react';
 // Cloudinary CDN Image URLs
-const resume = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037778/portfolio/images/resume2.png';
-const certificate1 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037725/portfolio/images/Petros-Asmamaw-Udemy-Certificate.jpg';
-const certificate2 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037728/portfolio/images/PetrosAsmamawReact.jpg';
+const resume = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074836/portfolio/images/resume2.png';
+const certificate1 = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074790/portfolio/images/Petros-Asmamaw-Udemy-Certificate.jpg';
+const certificate2 = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074793/portfolio/images/PetrosAsmamawReact.jpg';
 
-const shopping = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037803/portfolio/images/shopping.png';
-const admin = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037353/portfolio/images/admin.png';
-const game = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037631/portfolio/images/game.png';
-const notertk = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037707/portfolio/images/note-rtk.png';
-const movieSearching = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037769/portfolio/images/movie.png';
-const car = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037411/portfolio/images/car.png';
-const notesApp = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037715/portfolio/images/notes.png';
-const college = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037776/portfolio/images/college.png';
-const quiz = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037763/portfolio/images/quiz.png';
-const portfolio = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037749/portfolio/images/portfolio.png';
-const qandliai1 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037756/portfolio/images/qandliai1.png';
-const qandliai2 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037751/portfolio/images/qandliai2.png';
-const qandliai3 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037753/portfolio/images/qandliai3.png';
-const qandliai4 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037772/portfolio/images/qandliai4.png';
-const qandliai5 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037767/portfolio/images/qandliai5.png';
-const addisElectric1 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037315/portfolio/images/addis_electric_ecommrce_site.png';
-const addisElectric2 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037345/portfolio/images/adiss_electric_2.png';
-const addisElectric3 = 'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787037347/portfolio/images/adiss_electric_3.png';
-const resumePdf = 'https://res.cloudinary.com/asmiy35i/raw/upload/v1787037795/portfolio/documents/resume_petros_asmamaw_2p.pdf';
+const shopping = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074850/portfolio/images/shopping.png';
+const admin = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074247/portfolio/images/admin.png';
+const game = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074260/portfolio/images/game.png';
+const notertk = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074777/portfolio/images/note-rtk.png';
+const movieSearching = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074769/portfolio/images/movie.png';
+const car = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074249/portfolio/images/car.png';
+const notesApp = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074781/portfolio/images/notes.png';
+const college = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074252/portfolio/images/college.png';
+const quiz = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074828/portfolio/images/quiz.png';
+const portfolio = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074798/portfolio/images/portfolio.png';
+const qandliai1 = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074802/portfolio/images/qandliai1.png';
+const qandliai2 = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074807/portfolio/images/qandliai2.png';
+const qandliai3 = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074813/portfolio/images/qandliai3.png';
+const qandliai4 = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074817/portfolio/images/qandliai4.png';
+const qandliai5 = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074821/portfolio/images/qandliai5.png';
+const addisElectric1 = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074244/portfolio/images/addis_electric_ecommrce_site.png';
+const addisElectric2 = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074245/portfolio/images/adiss_electric_2.png';
+const addisElectric3 = 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074246/portfolio/images/adiss_electric_3.png';
+const resumePdf = '/resume-petros-asmamaw.pdf';
 
 
 
@@ -251,11 +251,11 @@ export const FULLSTACK_PROJECTS = [
     id: 10,
     type: 'Web + Mobile',
     category: 'Logistics · Fleet',
-    image: { src: '/projects/tml-1.webp', alt: 'TMLogistx movement officer live dispatch map' },
+    image: { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074871/portfolio/projects/tml-1.webp', alt: 'TMLogistx movement officer live dispatch map' },
     imageGallery: [
-      { src: '/projects/tml-1.webp', alt: 'Movement Officer: live dispatch map with ETA-ranked vehicles' },
-      { src: '/projects/tml-2.webp', alt: 'System Admin, Master Person and Logistics Coordinator: fleet, fuel and accident control' },
-      { src: '/projects/tml-3.webp', alt: 'Staff and Driver React Native app: Car is coming card and 5-step trip flow' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074871/portfolio/projects/tml-1.webp', alt: 'Movement Officer: live dispatch map with ETA-ranked vehicles' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074872/portfolio/projects/tml-2.webp', alt: 'System Admin, Master Person and Logistics Coordinator: fleet, fuel and accident control' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074874/portfolio/projects/tml-3.webp', alt: 'Staff and Driver React Native app: Car is coming card and 5-step trip flow' },
     ],
     title: 'TMLogistx - Staff Movement & Fleet Platform',
     description:
@@ -277,11 +277,11 @@ export const FULLSTACK_PROJECTS = [
     id: 11,
     type: 'Web + Mobile',
     category: 'FinTech · SACCO Banking',
-    image: { src: '/projects/sacco-1.webp', alt: 'Tila SACCO super admin head office dashboard' },
+    image: { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074864/portfolio/projects/sacco-1.webp', alt: 'Tila SACCO super admin head office dashboard' },
     imageGallery: [
-      { src: '/projects/sacco-1.webp', alt: 'Super Admin: branches, Axion products, payroll and bulk SMS' },
-      { src: '/projects/sacco-2.webp', alt: 'Branch Admin and Teller: withdrawal terminal with SMS OTP and double-entry ledger' },
-      { src: '/projects/sacco-3.webp', alt: 'Member mobile banking app: balance, digital receipts and Axion holdings' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074864/portfolio/projects/sacco-1.webp', alt: 'Super Admin: branches, Axion products, payroll and bulk SMS' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074865/portfolio/projects/sacco-2.webp', alt: 'Branch Admin and Teller: withdrawal terminal with SMS OTP and double-entry ledger' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074866/portfolio/projects/sacco-3.webp', alt: 'Member mobile banking app: balance, digital receipts and Axion holdings' },
     ],
     title: 'Tila SACCO - Banking Platform & Member App',
     description:
@@ -298,11 +298,11 @@ export const FULLSTACK_PROJECTS = [
     id: 12,
     type: 'Web + Mobile PWA',
     category: 'ERP · Business',
-    image: { src: '/projects/erp-1.webp', alt: 'Beyond ERP owner command center dashboard' },
+    image: { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074859/portfolio/projects/erp-1.webp', alt: 'Beyond ERP owner command center dashboard' },
     imageGallery: [
-      { src: '/projects/erp-1.webp', alt: 'Owner and Admin: revenue, profit, VAT and role-based access' },
-      { src: '/projects/erp-2.webp', alt: 'Manager: VAT invoices, P&L, approvals and payroll runs' },
-      { src: '/projects/erp-3.webp', alt: 'Staff: offline mobile PWA point of sale and sync queue' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074859/portfolio/projects/erp-1.webp', alt: 'Owner and Admin: revenue, profit, VAT and role-based access' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074861/portfolio/projects/erp-2.webp', alt: 'Manager: VAT invoices, P&L, approvals and payroll runs' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074862/portfolio/projects/erp-3.webp', alt: 'Staff: offline mobile PWA point of sale and sync queue' },
     ],
     title: 'Beyond ERP - Mobile-First ERP for Ethiopia',
     description:
@@ -322,11 +322,11 @@ export const FULLSTACK_PROJECTS = [
     id: 13,
     type: 'Web',
     category: 'E-commerce · Grocery',
-    image: { src: '/projects/yenat-1.webp', alt: "Y'enat Market homepage" },
+    image: { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074876/portfolio/projects/yenat-1.webp', alt: "Y'enat Market homepage" },
     imageGallery: [
-      { src: '/projects/yenat-1.webp', alt: 'Shoppers and families: bilingual homepage with hours, directions and payments' },
-      { src: '/projects/yenat-2.webp', alt: 'Event customers: Siga butchery and searchable aisle catalog' },
-      { src: '/projects/yenat-3.webp', alt: 'Restaurants and vendors: delivery van, wholesale supply and mobile view' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074876/portfolio/projects/yenat-1.webp', alt: 'Shoppers and families: bilingual homepage with hours, directions and payments' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074878/portfolio/projects/yenat-2.webp', alt: 'Event customers: Siga butchery and searchable aisle catalog' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074880/portfolio/projects/yenat-3.webp', alt: 'Restaurants and vendors: delivery van, wholesale supply and mobile view' },
     ],
     title: "Y'enat Market - Ethiopian Grocery, Las Vegas",
     description:
@@ -366,11 +366,11 @@ export const FULLSTACK_PROJECTS = [
     id: 1,
     type: 'Web',
     category: 'FinTech / AI',
-    image: { src: '/projects/tamagn-1.webp', alt: 'Tamagn Check merchant receipt verification screen' },
+    image: { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074867/portfolio/projects/tamagn-1.webp', alt: 'Tamagn Check merchant receipt verification screen' },
     imageGallery: [
-      { src: '/projects/tamagn-1.webp', alt: 'Merchant verifies a Telebirr receipt and gets a Genuine result' },
-      { src: '/projects/tamagn-2.webp', alt: 'Business dashboard with verification history and QR proof seal' },
-      { src: '/projects/tamagn-3.webp', alt: 'Developer Verify API with keys, cURL request and JSON response' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074867/portfolio/projects/tamagn-1.webp', alt: 'Merchant verifies a Telebirr receipt and gets a Genuine result' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074869/portfolio/projects/tamagn-2.webp', alt: 'Business dashboard with verification history and QR proof seal' },
+      { src: 'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796074870/portfolio/projects/tamagn-3.webp', alt: 'Developer Verify API with keys, cURL request and JSON response' },
     ],
     title: 'Tamagn Check',
     description:

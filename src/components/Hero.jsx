@@ -6,7 +6,7 @@ import { SOCIALS } from './siteLinks.jsx';
 import { FULLSTACK_PROJECTS } from '../constants.jsx';
 
 const myPhoto =
-  'https://res.cloudinary.com/asmiy35i/image/upload/f_auto,q_auto/v1787038695/portfolio/images/hero_photo.jpg';
+  'https://res.cloudinary.com/dkcanqmko/image/upload/f_auto,q_auto:best/v1796075081/portfolio/images/hero_photo.jpg';
 
 const EASE = [0.22, 1, 0.36, 1];
 
